@@ -1,5 +1,25 @@
 # Module 10: Tips, Tricks & Putting It All Together
 
+## Make It Your Own
+
+After cloning, remove the original remote and create your own GitHub repository:
+
+**Windows (PowerShell)**
+```powershell
+git remote remove origin
+gh repo create cc-fundamentals-10-tips-tricks --public --source=. --remote=origin --push
+```
+
+**Mac / Linux**
+```bash
+git remote remove origin
+gh repo create cc-fundamentals-10-tips-tricks --public --source=. --remote=origin --push
+```
+
+> **Prerequisite:** Install the [GitHub CLI](https://cli.github.com/) — `winget install GitHub.cli` (Windows) or `brew install gh` (Mac), then run `gh auth login` once.
+
+---
+
 The final instructional module of the Claude Code Fundamentals course. This module consolidates tips, tricks, and best practices to help you become more efficient with Claude Code.
 
 ## What You'll Learn
